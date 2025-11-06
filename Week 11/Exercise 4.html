@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UFT-8">
+	<title>Exercise 4</title>
+	<style>
+	   .container{
+	              display: grid;
+				  grid-template-columns: 1fr 1fr 1fr 1fr;
+				  grid-template-rows: 100px 100px 100px 100px;
+				  grid-gap: 10px;
+				  }
+		.boxes{border: 10px solid blue;
+		       background-color: pink;
+		      }  
+        #boxes2{ background-color: lightgreen; grid-column: span 2;}	
+        #boxes7{ background-color: lightblue; grid-row: span 2;}
+        #boxes9{ background-color: orange;}	
+        #boxes11{ background-color: black; color: white; grid-column: span 3;}			
+	</style>
+</head>
+<body>
+     <div class="container"> 
+	     <div class="boxes">Box 1</div>
+		 <div class="boxes" id="boxes2">Box 2</div>
+		 <div class="boxes">Box 3</div>
+		 <div class="boxes">Box 4</div>
+		 <div class="boxes">Box 5</div>
+		 <div class="boxes">Box 6</div>
+		 <div class="boxes" id="boxes7">Box 7</div>
+		 <div class="boxes">Box 8</div>
+		 <div class="boxes" id="boxes9">Box 9</div>
+		 <div class="boxes">Box 10</div>
+		 <div class="boxes" id="boxes11">Box 11</div>
+		 <div class="boxes">Box 12</div>
+	 </div>	 
+</body>
+</html>
